@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+gemini-code-*.md
+SITE_SNAPSHOT.txt
+node_modules/

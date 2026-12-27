@@ -1,0 +1,44 @@
+.keyboard-gate {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 44rem;
+  margin: var(--space-7) auto;
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.keyboard-gate__icon {
+  display: grid;
+  width: 4rem;
+  height: 4rem;
+  margin-inline: auto;
+  place-items: center;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-elevated);
+  color: var(--color-accent);
+}
+
+.keyboard-gate__icon svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.keyboard-gate__title {
+  margin-bottom: var(--space-2);
+  font-size: var(--font-size-2xl);
+}
+
+.keyboard-gate__text {
+  color: var(--color-text-muted);
+}
+
+.keyboard-gate__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}

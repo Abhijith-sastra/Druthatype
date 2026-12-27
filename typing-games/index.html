@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en-IN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DruthaType — Find your tempo. Master the keys.</title>
+  <meta name="description" content="DruthaType is a focused typing arcade with Word Cascade, Precision Test, Sparsha Mastery, Flow Rally, daily challenges, and a Hall of Fame.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DruthaType">
+  <meta property="og:title" content="DruthaType — Find your tempo. Master the keys.">
+  <meta property="og:description" content="Practice speed and accuracy across four focused typing games.">
+  <link rel="icon" href="../assets/favicon/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="../site.webmanifest">
+  <script>
+    (function () {
+      try {
+        var theme = window.localStorage.getItem("drutha_theme");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.setAttribute("data-theme", theme);
+        }
+      } catch (err) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/utilities.css">
+  <link rel="stylesheet" href="../assets/css/keyboard-gate.css">
+  <link rel="stylesheet" href="../assets/css/games.css">
+  <link rel="stylesheet" href="../assets/css/tips.css">
+  <script src="../assets/js/config.js" defer></script>
+  <script src="../assets/js/lib/storage.js" defer></script>
+  <script src="../assets/js/lib/date-utils.js" defer></script>
+  <script src="../assets/js/lib/daily-challenge.js" defer></script>
+  <script src="../assets/js/lib/achievements.js" defer></script>
+  <script src="../assets/js/lib/name-validator.js" defer></script>
+  <script src="../assets/js/lib/leaderboard-service.js" defer></script>
+  <script src="../assets/js/lib/keyboard-gate.js" defer></script>
+  <script src="../assets/js/lib/scroll-into-play.js" defer></script>
+  <script src="../assets/js/pages/hub.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html" aria-label="DruthaType home">
+        <svg aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-keyboard"></use></svg>
+        <span>DruthaType</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Institute Home</a></li><li><a class="nav-link" href="../typing-games/index.html" aria-current="page">Typing Games</a></li>
+          <li><a class="nav-link" href="../typing-tips/index.html">Typing Tips</a></li>
+          <li><a class="nav-link" href="../hall-of-fame/index.html">Hall of Fame</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-pressed="true" aria-label="Toggle dark and light theme">
+          <svg class="theme-icon theme-icon--sun" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-sun"></use></svg>
+          <svg class="theme-icon theme-icon--moon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-moon"></use></svg>
+        </button>
+        <button class="icon-button" type="button" data-sound-toggle aria-pressed="false" aria-label="Toggle key click sound">
+          <svg data-icon-on aria-hidden="true" hidden><use href="../assets/icons/sprite.svg#icon-volume-on"></use></svg>
+          <svg data-icon-off aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-volume-off"></use></svg>
+        </button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg class="nav-toggle__open" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-menu"></use></svg>
+          <svg class="nav-toggle__close" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <section class="container stack-6">
+      <div class="stack-4 hub-hero">
+        <div class="stack-3">
+          <p class="card__kicker">Typing arcade</p>
+          <h1>Find your tempo. Master the keys.</h1>
+          <p class="text-muted text-lg">Build speed without sacrificing accuracy across four focused drills.</p>
+        </div>
+        <div class="hub-hero__actions">
+          <a class="btn btn--primary" href="#games">Browse games</a>
+          <a class="btn btn--secondary" href="../hall-of-fame/index.html">Hall of Fame</a>
+        </div>
+      </div>
+
+      <section class="grid grid-3" aria-label="Daily challenge and progress">
+        <article class="card" aria-labelledby="daily-title">
+          <div class="card__header">
+            <div>
+              <p class="card__kicker">Today</p>
+              <h2 class="card__title" id="daily-title">Daily Challenge</h2>
+            </div>
+            <span class="badge badge--accent" id="daily-status">Loading</span>
+          </div>
+          <div class="card__body stack-3">
+            <p id="daily-name" class="font-bold">Loading challenge…</p>
+            <p id="daily-description" class="card__text">Preparing today’s deterministic goal.</p>
+            <a id="daily-link" class="btn btn--secondary" href="./index.html">Open challenge</a>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="progress-title">
+          <div class="card__header">
+            <div>
+              <p class="card__kicker">Local progress</p>
+              <h2 class="card__title" id="progress-title">Your Progress</h2>
+            </div>
+            <span class="badge badge--secondary" id="achievement-count">0 badges</span>
+          </div>
+          <div class="card__body stack-3">
+            <div class="grid grid-3">
+              <div class="stat"><span class="stat__label">Sessions</span><span class="stat__value" id="stat-sessions">0</span></div>
+              <div class="stat"><span class="stat__label">Streak</span><span class="stat__value" id="stat-streak">0</span></div>
+              <div class="stat"><span class="stat__label">Longest</span><span class="stat__value" id="stat-longest">0</span></div>
+            </div>
+            <details class="achievement-details">
+              <summary>View all badges</summary>
+              <ul class="achievement-list" id="achievement-list"></ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="hof-preview-title">
+          <div class="card__header">
+            <div>
+              <p class="card__kicker">Public rankings</p>
+              <h2 class="card__title" id="hof-preview-title">Hall of Fame #1</h2>
+            </div>
+            <span class="badge badge--rank-1">Top rank</span>
+          </div>
+          <div class="card__body stack-3">
+            <div id="hof-preview-list" class="stack-2 text-muted">Checking leaderboard availability…</div>
+            <a class="btn btn--ghost" href="../hall-of-fame/index.html">View Hall of Fame</a>
+          </div>
+        </article>
+      </section>
+
+      <section id="games" aria-labelledby="games-title">
+        <div class="stack-2 mb-4">
+          <p class="card__kicker">Choose a drill</p>
+          <h2 id="games-title">Four ways to practice</h2>
+        </div>
+        <div class="grid grid-4">
+          <a class="card card--interactive card-link stack-3" href="../games/word-cascade/index.html">
+            <span class="badge badge--accent">Arcade</span>
+            <h3 class="card__title">Word Cascade</h3>
+            <p class="card__text">Destroy falling words before they reach the bottom.</p>
+            <span class="stat"><span class="stat__label">Best</span><span class="stat__value" id="best-word-cascade">—</span></span>
+            <span class="card__play">Play <svg aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </a>
+
+          <a class="card card--interactive card-link stack-3" href="../games/precision-test/index.html">
+            <span class="badge badge--secondary">Timed</span>
+            <h3 class="card__title">Precision Test</h3>
+            <p class="card__text">Measure WPM and accuracy in 1, 3, or 5 minute tests.</p>
+            <span class="stat"><span class="stat__label">Best</span><span class="stat__value" id="best-precision-test">—</span></span>
+            <span class="card__play">Play <svg aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </a>
+
+          <a class="card card--interactive card-link stack-3" href="../games/sparsha-mastery/index.html">
+            <span class="badge badge--success">Guided</span>
+            <h3 class="card__title">Sparsha Mastery</h3>
+            <p class="card__text">Unlock four progressive touch-typing levels.</p>
+            <span class="stat"><span class="stat__label">Best</span><span class="stat__value" id="best-sparsha-mastery">—</span></span>
+            <span class="card__play">Play <svg aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </a>
+
+          <a class="card card--interactive card-link stack-3" href="../games/flow-rally/index.html">
+            <span class="badge">Racer</span>
+            <h3 class="card__title">Flow Rally</h3>
+            <p class="card__text">Race through real paragraphs with live progress.</p>
+            <span class="stat"><span class="stat__label">Best</span><span class="stat__value" id="best-flow-rally">—</span></span>
+            <span class="card__play">Play <svg aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-arrow-right"></use></svg></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="tips-title">
+        <div class="tips-spotlight card__body">
+          <div class="stack-3">
+            <p class="card__kicker">Spotlight</p>
+            <h2 class="card__title" id="tips-title">Typing Tips</h2>
+            <p class="card__text">Learn finger placement, posture, and the habits that make speed feel automatic.</p>
+          </div>
+          <a class="btn btn--primary" href="../typing-tips/index.html">Open guide</a>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>DruthaType — practice locally, improve consistently.</span>
+      <span class="text-muted">No account required.</span>
+    </div>
+  </footer>
+</body>
+</html>

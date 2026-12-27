@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-IN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flow Rally — DruthaType</title>
+  <meta name="description" content="Race through real paragraphs in Flow Rally with live progress, WPM, accuracy, and three difficulties.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DruthaType">
+  <meta property="og:title" content="Flow Rally — DruthaType">
+  <meta property="og:description" content="A paragraph speed racer with word-blocking typo correction and live progress.">
+  <link rel="icon" href="../../assets/favicon/icon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var theme = window.localStorage.getItem("drutha_theme");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.setAttribute("data-theme", theme);
+        }
+      } catch (err) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/utilities.css">
+  <link rel="stylesheet" href="../../assets/css/keyboard-gate.css">
+  <link rel="stylesheet" href="../../assets/css/games.css">
+  <link rel="stylesheet" href="../../assets/css/tips.css">
+  <script src="../../assets/js/config.js" defer></script>
+  <script src="../../assets/js/lib/storage.js" defer></script>
+  <script src="../../assets/js/lib/date-utils.js" defer></script>
+  <script src="../../assets/js/lib/daily-challenge.js" defer></script>
+  <script src="../../assets/js/lib/achievements.js" defer></script>
+  <script src="../../assets/js/lib/name-validator.js" defer></script>
+  <script src="../../assets/js/lib/leaderboard-service.js" defer></script>
+  <script src="../../assets/js/lib/keyboard-gate.js" defer></script>
+  <script src="../../assets/js/lib/scroll-into-play.js" defer></script>
+  <script src="../../assets/js/lib/engines/flow-rally-engine.js" defer></script>
+  <script src="../../assets/js/pages/flow-rally.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../../index.html" aria-label="DruthaType home">
+        <svg aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-keyboard"></use></svg>
+        <span>DruthaType</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../index.html">Institute Home</a></li><li><a class="nav-link" href="../../typing-games/index.html">Typing Games</a></li>
+          <li><a class="nav-link" href="../../typing-tips/index.html">Typing Tips</a></li>
+          <li><a class="nav-link" href="../../hall-of-fame/index.html">Hall of Fame</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-pressed="true" aria-label="Toggle dark and light theme">
+          <svg class="theme-icon theme-icon--sun" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-sun"></use></svg>
+          <svg class="theme-icon theme-icon--moon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-moon"></use></svg>
+        </button>
+        <button class="icon-button" type="button" data-sound-toggle aria-pressed="false" aria-label="Toggle key click sound">
+          <svg data-icon-on aria-hidden="true" hidden><use href="../../assets/icons/sprite.svg#icon-volume-on"></use></svg>
+          <svg data-icon-off aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-volume-off"></use></svg>
+        </button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg class="nav-toggle__open" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-menu"></use></svg>
+          <svg class="nav-toggle__close" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container game-shell">
+      <div id="fr-keyboard-gate"></div>
+
+      <section id="fr-game" class="stack-5" aria-label="Flow Rally game">
+        <header class="game-header">
+          <div>
+            <p class="card__kicker">Racer</p>
+            <h1 class="game-title">Flow Rally</h1>
+            <p class="game-subtitle">Race through a real paragraph. Wrong words turn red and block you until you fix them with Backspace.</p>
+          </div>
+          <a class="btn btn--ghost" href="../../typing-games/index.html">Typing Games</a>
+        </header>
+
+        <div class="controls" aria-label="Game controls">
+          <div class="pill-group" role="group" aria-label="Difficulty">
+            <button class="pill" type="button" data-difficulty="easy" aria-pressed="false">Easy</button>
+            <button class="pill is-active" type="button" data-difficulty="standard" aria-pressed="true">Standard</button>
+            <button class="pill" type="button" data-difficulty="hard" aria-pressed="false">Hard</button>
+          </div>
+        </div>
+
+        <section class="hud" aria-label="Race statistics">
+          <div class="hud__panel stat"><span class="stat__label">WPM</span><span class="stat__value" id="fr-wpm">0</span></div>
+          <div class="hud__panel stat"><span class="stat__label">Accuracy</span><span class="stat__value" id="fr-accuracy">0%</span></div>
+          <div class="hud__panel stat"><span class="stat__label">Progress</span><span class="stat__value" id="fr-progress">0%</span></div>
+          <div class="hud__panel stat"><span class="stat__label">Time</span><span class="stat__value" id="fr-time">0:00</span></div>
+        </section>
+
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-bar progress-bar--accent" id="fr-progress-bar"></div>
+        </div>
+
+        <div class="arena arena--type" id="fr-arena" role="application" aria-label="Flow Rally typing area">
+          <label class="visually-hidden" for="fr-input">Type the passage</label>
+          <input class="visually-hidden" id="fr-input" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-describedby="fr-buffer">
+
+          <p class="card__kicker mb-3" id="fr-passage-title">Choose a passage</p>
+          <div class="typing-area flow-words" id="fr-typing-area" aria-live="off">
+            <span class="caret" id="fr-caret" aria-hidden="true"></span>
+          </div>
+
+          <div class="arena-status">
+            <div class="badge badge--secondary" id="fr-buffer" aria-live="polite">Type to begin</div>
+          </div>
+
+          <div class="overlay" id="fr-start-overlay">
+            <div class="result-panel">
+              <p class="card__kicker">Ready?</p>
+              <h2>Start the race</h2>
+              <p class="card__text">Type each word, then press Space to move on. Backspace fixes the current word before you can advance.</p>
+              <button class="btn btn--primary" id="fr-start" type="button">Start race</button>
+            </div>
+          </div>
+
+          <div class="overlay" id="fr-result-overlay" hidden>
+            <div class="result-panel stack-4">
+              <p class="card__kicker">Race complete</p>
+              <h2 id="fr-final-wpm">0 WPM</h2>
+              <p class="card__text" id="fr-final-accuracy">0% accuracy</p>
+              <p class="card__text" id="fr-final-summary">0 WPM · 0% · Standard</p>
+              <p class="badge badge--success hidden" id="fr-new-best">New personal best</p>
+
+              <form class="stack-3" id="fr-leaderboard-form">
+                <div class="field">
+                  <label for="fr-player-name">Display name for Hall of Fame</label>
+                  <input class="input" id="fr-player-name" type="text" maxlength="40" autocomplete="off" placeholder="Your name">
+                  <p class="field__help">Your name and this result will be displayed publicly on the Hall of Fame page. Entering your real name does not verify your identity.</p>
+                </div>
+                <button class="btn btn--secondary" id="fr-submit-score" type="submit">Submit score</button>
+                <p class="field__help" id="fr-submit-status" aria-live="polite"></p>
+              </form>
+
+              <button class="btn btn--primary" id="fr-play-again" type="button">Race again</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>DruthaType — practice locally, improve consistently.</span>
+      <span class="text-muted">No account required.</span>
+    </div>
+  </footer>
+</body>
+</html>

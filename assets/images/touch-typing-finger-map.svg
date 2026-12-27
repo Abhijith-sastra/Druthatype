@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" role="img" aria-label="Touch typing finger placement map">
+<rect width="960" height="390" rx="24" fill="#181B28"/>
+<text x="480" y="34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#F1F5F9">Finger Placement Map</text>
+<g>
+<rect x="77" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="81" y="105" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="102.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">`</text>
+</g>
+<g>
+<rect x="131" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="135" y="105" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="156.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">1</text>
+</g>
+<g>
+<rect x="185" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="189" y="105" width="42" height="4" rx="2" fill="#F59E0B" opacity="0.9"/>
+<text x="210.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">2</text>
+</g>
+<g>
+<rect x="239" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="243" y="105" width="42" height="4" rx="2" fill="#10B981" opacity="0.9"/>
+<text x="264.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">3</text>
+</g>
+<g>
+<rect x="293" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="297" y="105" width="42" height="4" rx="2" fill="#22D3EE" opacity="0.9"/>
+<text x="318.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">4</text>
+</g>
+<g>
+<rect x="347" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="351" y="105" width="42" height="4" rx="2" fill="#22D3EE" opacity="0.9"/>
+<text x="372.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">5</text>
+</g>
+<g>
+<rect x="401" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="405" y="105" width="42" height="4" rx="2" fill="#818CF8" opacity="0.9"/>
+<text x="426.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">6</text>
+</g>
+<g>
+<rect x="455" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="459" y="105" width="42" height="4" rx="2" fill="#818CF8" opacity="0.9"/>
+<text x="480.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">7</text>
+</g>
+<g>
+<rect x="509" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="513" y="105" width="42" height="4" rx="2" fill="#10B981" opacity="0.9"/>
+<text x="534.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">8</text>
+</g>
+<g>
+<rect x="563" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="567" y="105" width="42" height="4" rx="2" fill="#F59E0B" opacity="0.9"/>
+<text x="588.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">9</text>
+</g>
+<g>
+<rect x="617" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="621" y="105" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="642.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">0</text>
+</g>
+<g>
+<rect x="671" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="675" y="105" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="696.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">-</text>
+</g>
+<g>
+<rect x="725" y="70" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="729" y="105" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="750.0" y="95.33333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">=</text>
+</g>
+<g>
+<rect x="779" y="70" width="104" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="783" y="105" width="96" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="831.0" y="96.0" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#F1F5F9">Backspace</text>
+</g>
+<g>
+<rect x="50" y="122" width="104" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="54" y="157" width="96" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="102.0" y="148.0" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#F1F5F9">Tab</text>
+</g>
+<g>
+<rect x="158" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="162" y="157" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="183.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">Q</text>
+</g>
+<g>
+<rect x="212" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="216" y="157" width="42" height="4" rx="2" fill="#F59E0B" opacity="0.9"/>
+<text x="237.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">W</text>
+</g>
+<g>
+<rect x="266" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="270" y="157" width="42" height="4" rx="2" fill="#10B981" opacity="0.9"/>
+<text x="291.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">E</text>
+</g>
+<g>
+<rect x="320" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="324" y="157" width="42" height="4" rx="2" fill="#22D3EE" opacity="0.9"/>
+<text x="345.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">R</text>
+</g>
+<g>
+<rect x="374" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="378" y="157" width="42" height="4" rx="2" fill="#22D3EE" opacity="0.9"/>
+<text x="399.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">T</text>
+</g>
+<g>
+<rect x="428" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="432" y="157" width="42" height="4" rx="2" fill="#818CF8" opacity="0.9"/>
+<text x="453.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">Y</text>
+</g>
+<g>
+<rect x="482" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="486" y="157" width="42" height="4" rx="2" fill="#818CF8" opacity="0.9"/>
+<text x="507.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">U</text>
+</g>
+<g>
+<rect x="536" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="540" y="157" width="42" height="4" rx="2" fill="#10B981" opacity="0.9"/>
+<text x="561.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">I</text>
+</g>
+<g>
+<rect x="590" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="594" y="157" width="42" height="4" rx="2" fill="#F59E0B" opacity="0.9"/>
+<text x="615.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">O</text>
+</g>
+<g>
+<rect x="644" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="648" y="157" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="669.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">P</text>
+</g>
+<g>
+<rect x="698" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="702" y="157" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="723.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">[</text>
+</g>
+<g>
+<rect x="752" y="122" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="756" y="157" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="777.0" y="147.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">]</text>
+</g>
+<g>
+<rect x="806" y="122" width="104" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="810" y="157" width="96" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="858.0" y="148.0" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#F1F5F9">\</text>
+</g>
+<g>
+<rect x="77" y="174" width="104" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="81" y="209" width="96" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="129.0" y="200.0" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#F1F5F9">Caps</text>
+</g>
+<g>
+<rect x="185" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="189" y="209" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="210.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">A</text>
+</g>
+<g>
+<rect x="239" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="243" y="209" width="42" height="4" rx="2" fill="#F59E0B" opacity="0.9"/>
+<text x="264.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">S</text>
+</g>
+<g>
+<rect x="293" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="297" y="209" width="42" height="4" rx="2" fill="#10B981" opacity="0.9"/>
+<text x="318.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">D</text>
+</g>
+<g>
+<rect x="347" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="351" y="209" width="42" height="4" rx="2" fill="#22D3EE" opacity="0.9"/>
+<text x="372.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">F</text>
+<rect x="367.0" y="203" width="10" height="5" rx="2.5" fill="#F1F5F9" opacity="0.85"/>
+</g>
+<g>
+<rect x="401" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="405" y="209" width="42" height="4" rx="2" fill="#22D3EE" opacity="0.9"/>
+<text x="426.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">G</text>
+</g>
+<g>
+<rect x="455" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="459" y="209" width="42" height="4" rx="2" fill="#818CF8" opacity="0.9"/>
+<text x="480.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">H</text>
+</g>
+<g>
+<rect x="509" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="513" y="209" width="42" height="4" rx="2" fill="#818CF8" opacity="0.9"/>
+<text x="534.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">J</text>
+<rect x="529.0" y="203" width="10" height="5" rx="2.5" fill="#F1F5F9" opacity="0.85"/>
+</g>
+<g>
+<rect x="563" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="567" y="209" width="42" height="4" rx="2" fill="#10B981" opacity="0.9"/>
+<text x="588.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">K</text>
+</g>
+<g>
+<rect x="617" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="621" y="209" width="42" height="4" rx="2" fill="#F59E0B" opacity="0.9"/>
+<text x="642.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">L</text>
+</g>
+<g>
+<rect x="671" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="675" y="209" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="696.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">;</text>
+</g>
+<g>
+<rect x="725" y="174" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="729" y="209" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="750.0" y="199.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">'</text>
+</g>
+<g>
+<rect x="779" y="174" width="104" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="783" y="209" width="96" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="831.0" y="200.0" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#F1F5F9">Enter</text>
+</g>
+<g>
+<rect x="104" y="226" width="104" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="108" y="261" width="96" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="156.0" y="252.0" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#F1F5F9">Shift</text>
+</g>
+<g>
+<rect x="212" y="226" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="216" y="261" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="237.0" y="251.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">Z</text>
+</g>
+<g>
+<rect x="266" y="226" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="270" y="261" width="42" height="4" rx="2" fill="#F59E0B" opacity="0.9"/>
+<text x="291.0" y="251.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">X</text>
+</g>
+<g>
+<rect x="320" y="226" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="324" y="261" width="42" height="4" rx="2" fill="#10B981" opacity="0.9"/>
+<text x="345.0" y="251.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">C</text>
+</g>
+<g>
+<rect x="374" y="226" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="378" y="261" width="42" height="4" rx="2" fill="#22D3EE" opacity="0.9"/>
+<text x="399.0" y="251.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">V</text>
+</g>
+<g>
+<rect x="428" y="226" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="432" y="261" width="42" height="4" rx="2" fill="#22D3EE" opacity="0.9"/>
+<text x="453.0" y="251.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">B</text>
+</g>
+<g>
+<rect x="482" y="226" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="486" y="261" width="42" height="4" rx="2" fill="#818CF8" opacity="0.9"/>
+<text x="507.0" y="251.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">N</text>
+</g>
+<g>
+<rect x="536" y="226" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="540" y="261" width="42" height="4" rx="2" fill="#818CF8" opacity="0.9"/>
+<text x="561.0" y="251.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">M</text>
+</g>
+<g>
+<rect x="590" y="226" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="594" y="261" width="42" height="4" rx="2" fill="#10B981" opacity="0.9"/>
+<text x="615.0" y="251.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">,</text>
+</g>
+<g>
+<rect x="644" y="226" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="648" y="261" width="42" height="4" rx="2" fill="#F59E0B" opacity="0.9"/>
+<text x="669.0" y="251.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">.</text>
+</g>
+<g>
+<rect x="698" y="226" width="50" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="702" y="261" width="42" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="723.0" y="251.33333333333334" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">/</text>
+</g>
+<g>
+<rect x="752" y="226" width="104" height="42" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="756" y="261" width="96" height="4" rx="2" fill="#F43F5E" opacity="0.9"/>
+<text x="804.0" y="252.0" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#F1F5F9">Shift</text>
+</g>
+<g>
+<rect x="212" y="278" width="50" height="34" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="216" y="305" width="42" height="4" rx="2" fill="#94A3B8" opacity="0.9"/>
+<text x="237.0" y="299.3333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">Ctrl</text>
+</g>
+<g>
+<rect x="266" y="278" width="50" height="34" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="270" y="305" width="42" height="4" rx="2" fill="#94A3B8" opacity="0.9"/>
+<text x="291.0" y="299.3333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">Alt</text>
+</g>
+<g>
+<rect x="320" y="278" width="320" height="34" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="324" y="305" width="312" height="4" rx="2" fill="#94A3B8" opacity="0.9"/>
+<text x="480.0" y="300.6666666666667" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#F1F5F9">Space</text>
+</g>
+<g>
+<rect x="644" y="278" width="50" height="34" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="648" y="305" width="42" height="4" rx="2" fill="#94A3B8" opacity="0.9"/>
+<text x="669.0" y="299.3333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">Alt</text>
+</g>
+<g>
+<rect x="698" y="278" width="50" height="34" rx="8" fill="#222638" stroke="#2D3348" stroke-width="1.5"/>
+<rect x="702" y="305" width="42" height="4" rx="2" fill="#94A3B8" opacity="0.9"/>
+<text x="723.0" y="299.3333333333333" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9">Ctrl</text>
+</g>
+<path d="M70 318 H430" stroke="#22D3EE" stroke-width="2" opacity="0.55"/>
+<path d="M530 318 H890" stroke="#F59E0B" stroke-width="2" opacity="0.55"/>
+<text x="250" y="314" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#22D3EE">Left hand</text>
+<text x="710" y="314" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#F59E0B">Right hand</text>
+<rect x="60" y="336" width="840" height="42" rx="12" fill="#222638" stroke="#2D3348"/>
+<rect x="90" y="349" width="16" height="16" rx="4" fill="#F43F5E"/>
+<text x="114" y="362" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#F1F5F9">Pinky</text>
+<rect x="230" y="349" width="16" height="16" rx="4" fill="#F59E0B"/>
+<text x="254" y="362" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#F1F5F9">Ring</text>
+<rect x="370" y="349" width="16" height="16" rx="4" fill="#10B981"/>
+<text x="394" y="362" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#F1F5F9">Middle</text>
+<rect x="560" y="349" width="16" height="16" rx="4" fill="#22D3EE"/>
+<text x="584" y="362" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#F1F5F9">Index (L / R)</text>
+<rect x="790" y="349" width="16" height="16" rx="4" fill="#94A3B8"/>
+<text x="814" y="362" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#F1F5F9">Thumb</text>
+</svg>

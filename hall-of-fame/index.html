@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-IN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hall of Fame — DruthaType</title>
+  <meta name="description" content="Top DruthaType scores across Word Cascade, Precision Test, Sparsha Mastery, and Flow Rally.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DruthaType">
+  <meta property="og:title" content="Hall of Fame — DruthaType">
+  <meta property="og:description" content="Top scores across all DruthaType games and difficulties.">
+  <link rel="icon" href="../assets/favicon/icon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var theme = window.localStorage.getItem("drutha_theme");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.setAttribute("data-theme", theme);
+        }
+      } catch (err) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/utilities.css">
+  <link rel="stylesheet" href="../assets/css/keyboard-gate.css">
+  <link rel="stylesheet" href="../assets/css/games.css">
+  <link rel="stylesheet" href="../assets/css/tips.css">
+  <script src="../assets/js/config.js" defer></script>
+  <script src="../assets/js/lib/storage.js" defer></script>
+  <script src="../assets/js/lib/date-utils.js" defer></script>
+  <script src="../assets/js/lib/daily-challenge.js" defer></script>
+  <script src="../assets/js/lib/achievements.js" defer></script>
+  <script src="../assets/js/lib/name-validator.js" defer></script>
+  <script src="../assets/js/lib/leaderboard-service.js" defer></script>
+  <script src="../assets/js/lib/keyboard-gate.js" defer></script>
+  <script src="../assets/js/lib/scroll-into-play.js" defer></script>
+  <script src="../assets/js/pages/hall-of-fame.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html" aria-label="DruthaType home">
+        <svg aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-keyboard"></use></svg>
+        <span>DruthaType</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Institute Home</a></li><li><a class="nav-link" href="../typing-games/index.html">Typing Games</a></li>
+          <li><a class="nav-link" href="../typing-tips/index.html">Typing Tips</a></li>
+          <li><a class="nav-link" href="../hall-of-fame/index.html" aria-current="page">Hall of Fame</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-pressed="true" aria-label="Toggle dark and light theme">
+          <svg class="theme-icon theme-icon--sun" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-sun"></use></svg>
+          <svg class="theme-icon theme-icon--moon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-moon"></use></svg>
+        </button>
+        <button class="icon-button" type="button" data-sound-toggle aria-pressed="false" aria-label="Toggle key click sound">
+          <svg data-icon-on aria-hidden="true" hidden><use href="../assets/icons/sprite.svg#icon-volume-on"></use></svg>
+          <svg data-icon-off aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-volume-off"></use></svg>
+        </button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg class="nav-toggle__open" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-menu"></use></svg>
+          <svg class="nav-toggle__close" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container game-shell">
+      <section id="hof-game" class="stack-5" aria-label="Hall of Fame">
+        <header class="game-header">
+          <div>
+            <p class="card__kicker">Champions</p>
+            <h1 class="game-title">Hall of Fame</h1>
+            <p class="game-subtitle">Top scores across every game and difficulty. Finish a run in any game to submit your name.</p>
+          </div>
+          <a class="btn btn--ghost" href="../typing-games/index.html">Typing Games</a>
+        </header>
+
+        <div class="controls" aria-label="Leaderboard filters">
+          <div class="pill-group" role="group" aria-label="Game" id="hof-games">
+            <button class="pill is-active" type="button" data-game="word-cascade" aria-pressed="true">Word Cascade</button>
+            <button class="pill" type="button" data-game="precision-test" aria-pressed="false">Precision Test</button>
+            <button class="pill" type="button" data-game="sparsha-mastery" aria-pressed="false">Sparsha Mastery</button>
+            <button class="pill" type="button" data-game="flow-rally" aria-pressed="false">Flow Rally</button>
+          </div>
+          <div class="pill-group" role="group" aria-label="Difficulty" id="hof-difficulties">
+            <button class="pill is-active" type="button" data-difficulty="all" aria-pressed="true">All</button>
+            <button class="pill" type="button" data-difficulty="easy" aria-pressed="false">Easy</button>
+            <button class="pill" type="button" data-difficulty="standard" aria-pressed="false">Standard</button>
+            <button class="pill" type="button" data-difficulty="hard" aria-pressed="false">Hard</button>
+          </div>
+        </div>
+
+        <p class="hof-status" id="hof-status" aria-live="polite">Loading leaderboard…</p>
+
+        <section class="card" id="hof-table-card" aria-label="Leaderboard standings">
+          <div class="card__body">
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Rank</th>
+                    <th scope="col">Player</th>
+                    <th scope="col">Result</th>
+                  </tr>
+                </thead>
+                <tbody id="hof-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <div id="hof-empty"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>DruthaType — practice locally, improve consistently.</span>
+      <span class="text-muted">No account required.</span>
+    </div>
+  </footer>
+</body>
+</html>

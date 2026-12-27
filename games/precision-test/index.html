@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-IN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Precision Test — DruthaType</title>
+  <meta name="description" content="Take a timed 1, 3, or 5 minute Precision Test and measure WPM with accuracy across three difficulties.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DruthaType">
+  <meta property="og:title" content="Precision Test — DruthaType">
+  <meta property="og:description" content="Timed WPM and accuracy drills with 1, 3, and 5 minute modes.">
+  <link rel="icon" href="../../assets/favicon/icon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var theme = window.localStorage.getItem("drutha_theme");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.setAttribute("data-theme", theme);
+        }
+      } catch (err) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/utilities.css">
+  <link rel="stylesheet" href="../../assets/css/keyboard-gate.css">
+  <link rel="stylesheet" href="../../assets/css/games.css">
+  <link rel="stylesheet" href="../../assets/css/tips.css">
+  <script src="../../assets/js/config.js" defer></script>
+  <script src="../../assets/js/lib/storage.js" defer></script>
+  <script src="../../assets/js/lib/date-utils.js" defer></script>
+  <script src="../../assets/js/lib/daily-challenge.js" defer></script>
+  <script src="../../assets/js/lib/achievements.js" defer></script>
+  <script src="../../assets/js/lib/name-validator.js" defer></script>
+  <script src="../../assets/js/lib/leaderboard-service.js" defer></script>
+  <script src="../../assets/js/lib/keyboard-gate.js" defer></script>
+  <script src="../../assets/js/lib/scroll-into-play.js" defer></script>
+  <script src="../../assets/js/lib/engines/precision-test-engine.js" defer></script>
+  <script src="../../assets/js/pages/precision-test.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../../index.html" aria-label="DruthaType home">
+        <svg aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-keyboard"></use></svg>
+        <span>DruthaType</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../index.html">Institute Home</a></li><li><a class="nav-link" href="../../typing-games/index.html">Typing Games</a></li>
+          <li><a class="nav-link" href="../../typing-tips/index.html">Typing Tips</a></li>
+          <li><a class="nav-link" href="../../hall-of-fame/index.html">Hall of Fame</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-pressed="true" aria-label="Toggle dark and light theme">
+          <svg class="theme-icon theme-icon--sun" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-sun"></use></svg>
+          <svg class="theme-icon theme-icon--moon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-moon"></use></svg>
+        </button>
+        <button class="icon-button" type="button" data-sound-toggle aria-pressed="false" aria-label="Toggle key click sound">
+          <svg data-icon-on aria-hidden="true" hidden><use href="../../assets/icons/sprite.svg#icon-volume-on"></use></svg>
+          <svg data-icon-off aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-volume-off"></use></svg>
+        </button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg class="nav-toggle__open" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-menu"></use></svg>
+          <svg class="nav-toggle__close" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container game-shell">
+      <div id="pt-keyboard-gate"></div>
+
+      <section id="pt-game" class="stack-5" aria-label="Precision Test game">
+        <header class="game-header">
+          <div>
+            <p class="card__kicker">Timed</p>
+            <h1 class="game-title">Precision Test</h1>
+            <p class="game-subtitle">The clock starts on your first keystroke. Choose 1, 3, or 5 minutes and guard your accuracy.</p>
+          </div>
+          <a class="btn btn--ghost" href="../../typing-games/index.html">Typing Games</a>
+        </header>
+
+        <div class="controls" aria-label="Game controls">
+          <div class="pill-group" role="group" aria-label="Difficulty">
+            <button class="pill" type="button" data-difficulty="easy" aria-pressed="false">Easy</button>
+            <button class="pill is-active" type="button" data-difficulty="standard" aria-pressed="true">Standard</button>
+            <button class="pill" type="button" data-difficulty="hard" aria-pressed="false">Hard</button>
+          </div>
+          <div class="pill-group" role="group" aria-label="Duration">
+            <button class="pill" type="button" data-duration="1" aria-pressed="true">1 min</button>
+            <button class="pill" type="button" data-duration="3" aria-pressed="false">3 min</button>
+            <button class="pill" type="button" data-duration="5" aria-pressed="false">5 min</button>
+          </div>
+        </div>
+
+        <section class="hud" aria-label="Test statistics">
+          <div class="hud__panel stat"><span class="stat__label">Time</span><span class="stat__value" id="pt-time">1:00</span></div>
+          <div class="hud__panel stat"><span class="stat__label">WPM</span><span class="stat__value" id="pt-wpm">0</span></div>
+          <div class="hud__panel stat"><span class="stat__label">Accuracy</span><span class="stat__value" id="pt-accuracy">0%</span></div>
+          <div class="hud__panel stat"><span class="stat__label">Progress</span><span class="stat__value" id="pt-progress">0%</span></div>
+        </section>
+
+        <div class="arena arena--type" id="pt-arena" role="application" aria-label="Precision Test typing area">
+          <label class="visually-hidden" for="pt-input">Type the passage</label>
+          <input class="visually-hidden" id="pt-input" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-describedby="pt-buffer">
+
+          <div class="typing-area" id="pt-typing-area" aria-live="off">
+            <span class="caret" id="pt-caret" aria-hidden="true"></span>
+          </div>
+
+          <div class="arena-status">
+            <div class="badge badge--secondary" id="pt-buffer" aria-live="polite">Type to begin</div>
+          </div>
+
+          <div class="progress-track mt-3 mx-4" aria-hidden="true">
+            <div class="progress-bar progress-bar--accent" id="pt-progress-bar"></div>
+          </div>
+
+          <div class="overlay" id="pt-start-overlay">
+            <div class="result-panel">
+              <p class="card__kicker">Ready?</p>
+              <h2>Start the clock</h2>
+              <p class="card__text">Type the passage exactly. The countdown begins on your first keystroke; Backspace edits your position.</p>
+              <button class="btn btn--primary" id="pt-start" type="button">Start test</button>
+            </div>
+          </div>
+
+          <div class="overlay" id="pt-result-overlay" hidden>
+            <div class="result-panel stack-4">
+              <p class="card__kicker">Test complete</p>
+              <h2 id="pt-final-wpm">0 WPM</h2>
+              <p class="card__text" id="pt-final-accuracy">0% accuracy</p>
+              <p class="card__text" id="pt-final-summary">0 WPM · 0% · 1 min · Standard</p>
+              <p class="badge badge--success hidden" id="pt-new-best">New personal best</p>
+
+              <div id="pt-hof-section" hidden>
+                <p class="field__help" id="pt-hof-note">Accuracy gate passed.</p>
+                <form class="stack-3" id="pt-leaderboard-form">
+                  <div class="field">
+                    <label for="pt-player-name">Display name for Hall of Fame</label>
+                    <input class="input" id="pt-player-name" type="text" maxlength="40" autocomplete="off" placeholder="Your name">
+                    <p class="field__help">Your name and this result will be displayed publicly on the Hall of Fame page. Entering your real name does not verify your identity.</p>
+                  </div>
+                  <button class="btn btn--secondary" id="pt-submit-score" type="submit">Submit score</button>
+                  <p class="field__help" id="pt-submit-status" aria-live="polite"></p>
+                </form>
+              </div>
+
+              <button class="btn btn--primary" id="pt-play-again" type="button">Play again</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>DruthaType — practice locally, improve consistently.</span>
+      <span class="text-muted">No account required.</span>
+    </div>
+  </footer>
+</body>
+</html>

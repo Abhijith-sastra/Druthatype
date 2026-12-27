@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-IN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sparsha Mastery — DruthaType</title>
+  <meta name="description" content="Unlock four progressive Sparsha Mastery touch-typing drills with a live keyboard map, finger legend, and locked levels.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DruthaType">
+  <meta property="og:title" content="Sparsha Mastery — DruthaType">
+  <meta property="og:description" content="Guided touch-typing levels with live key highlights and finger-color guidance.">
+  <link rel="icon" href="../../assets/favicon/icon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var theme = window.localStorage.getItem("drutha_theme");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.setAttribute("data-theme", theme);
+        }
+      } catch (err) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/utilities.css">
+  <link rel="stylesheet" href="../../assets/css/keyboard-gate.css">
+  <link rel="stylesheet" href="../../assets/css/games.css">
+  <link rel="stylesheet" href="../../assets/css/tips.css">
+  <script src="../../assets/js/config.js" defer></script>
+  <script src="../../assets/js/lib/storage.js" defer></script>
+  <script src="../../assets/js/lib/date-utils.js" defer></script>
+  <script src="../../assets/js/lib/daily-challenge.js" defer></script>
+  <script src="../../assets/js/lib/achievements.js" defer></script>
+  <script src="../../assets/js/lib/name-validator.js" defer></script>
+  <script src="../../assets/js/lib/leaderboard-service.js" defer></script>
+  <script src="../../assets/js/lib/keyboard-gate.js" defer></script>
+  <script src="../../assets/js/lib/scroll-into-play.js" defer></script>
+  <script src="../../assets/js/lib/engines/sparsha-mastery-engine.js" defer></script>
+  <script src="../../assets/js/pages/sparsha-mastery.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../../index.html" aria-label="DruthaType home">
+        <svg aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-keyboard"></use></svg>
+        <span>DruthaType</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../index.html">Institute Home</a></li><li><a class="nav-link" href="../../typing-games/index.html">Typing Games</a></li>
+          <li><a class="nav-link" href="../../typing-tips/index.html">Typing Tips</a></li>
+          <li><a class="nav-link" href="../../hall-of-fame/index.html">Hall of Fame</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-pressed="true" aria-label="Toggle dark and light theme">
+          <svg class="theme-icon theme-icon--sun" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-sun"></use></svg>
+          <svg class="theme-icon theme-icon--moon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-moon"></use></svg>
+        </button>
+        <button class="icon-button" type="button" data-sound-toggle aria-pressed="false" aria-label="Toggle key click sound">
+          <svg data-icon-on aria-hidden="true" hidden><use href="../../assets/icons/sprite.svg#icon-volume-on"></use></svg>
+          <svg data-icon-off aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-volume-off"></use></svg>
+        </button>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg class="nav-toggle__open" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-menu"></use></svg>
+          <svg class="nav-toggle__close" aria-hidden="true"><use href="../../assets/icons/sprite.svg#icon-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="container game-shell">
+      <div id="sm-keyboard-gate"></div>
+
+      <section id="sm-game" class="stack-5" aria-label="Sparsha Mastery game">
+        <header class="game-header">
+          <div>
+            <p class="card__kicker">Guided</p>
+            <h1 class="game-title">Sparsha Mastery</h1>
+            <p class="game-subtitle">Four locked touch-typing drills. Pass each level to unlock the next, with live finger guidance below.</p>
+          </div>
+          <a class="btn btn--ghost" href="../../typing-games/index.html">Typing Games</a>
+        </header>
+
+        <div class="controls" aria-label="Game controls">
+          <div class="pill-group" role="group" aria-label="Difficulty">
+            <button class="pill" type="button" data-difficulty="easy" aria-pressed="false">Easy</button>
+            <button class="pill is-active" type="button" data-difficulty="standard" aria-pressed="true">Standard</button>
+            <button class="pill" type="button" data-difficulty="hard" aria-pressed="false">Hard</button>
+          </div>
+        </div>
+
+        <section class="hud" aria-label="Drill statistics">
+          <div class="hud__panel stat"><span class="stat__label">Level</span><span class="stat__value" id="sm-level-label">Level 1 — Home Row</span></div>
+          <div class="hud__panel stat"><span class="stat__label">Accuracy</span><span class="stat__value" id="sm-accuracy">0%</span></div>
+          <div class="hud__panel stat"><span class="stat__label">WPM</span><span class="stat__value" id="sm-wpm">0</span></div>
+          <div class="hud__panel stat"><span class="stat__label">Time</span><span class="stat__value" id="sm-time">0:00</span></div>
+          <div class="hud__panel stat"><span class="stat__label">Progress</span><span class="stat__value" id="sm-progress">0%</span></div>
+        </section>
+
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-bar progress-bar--accent" id="sm-progress-bar"></div>
+        </div>
+
+        <div class="sparsha-grid">
+          <section class="game-panel stack-4" aria-label="Drill area" style="padding: var(--space-5);">
+            <div class="level-select" id="sm-levels" aria-label="Sparsha levels"></div>
+
+            <div class="arena arena--compact" id="sm-arena" role="application" aria-label="Sparsha drill">
+              <label class="visually-hidden" for="sm-input">Type the drill</label>
+              <input class="visually-hidden" id="sm-input" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-describedby="sm-buffer">
+
+              <div class="drill-text" id="sm-drill" aria-live="off"></div>
+
+              <div class="arena-status">
+                <div class="badge badge--secondary" id="sm-buffer" aria-live="polite">Type to begin</div>
+              </div>
+
+              <div class="overlay" id="sm-start-overlay">
+                <div class="result-panel">
+                  <p class="card__kicker">Ready?</p>
+                  <h2>Start Level <span id="sm-start-level">1</span></h2>
+                  <p class="card__text">Follow the highlighted key on the map. Use Backspace to correct your position.</p>
+                  <button class="btn btn--primary" id="sm-start" type="button">Start drill</button>
+                </div>
+              </div>
+
+              <div class="overlay" id="sm-result-overlay" hidden>
+                <div class="result-panel stack-4">
+                  <p class="card__kicker">Drill complete</p>
+                  <h2 id="sm-final-level">Level 1 — Home Row</h2>
+                  <p class="card__text" id="sm-final-accuracy">0% accuracy</p>
+                  <p class="card__text" id="sm-final-wpm">0 WPM</p>
+                  <p class="card__text" id="sm-final-threshold">Needed 90%</p>
+                  <p class="badge badge--success hidden" id="sm-pass-badge">Level passed</p>
+
+                  <div id="sm-hof-section" hidden>
+                    <p class="field__help" id="sm-hof-note">Level 4 passed.</p>
+                    <form class="stack-3" id="sm-leaderboard-form">
+                      <div class="field">
+                        <label for="sm-player-name">Display name for Hall of Fame</label>
+                        <input class="input" id="sm-player-name" type="text" maxlength="40" autocomplete="off" placeholder="Your name">
+                        <p class="field__help">Your name and this result will be displayed publicly on the Hall of Fame page. Entering your real name does not verify your identity.</p>
+                      </div>
+                      <button class="btn btn--secondary" id="sm-submit-score" type="submit">Submit score</button>
+                      <p class="field__help" id="sm-submit-status" aria-live="polite"></p>
+                    </form>
+                  </div>
+
+                  <button class="btn btn--primary" id="sm-play-again" type="button">Play again</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <aside class="keyboard-panel" aria-label="Keyboard guidance">
+            <div id="sm-keyboard"></div>
+
+            <div class="finger-legend" aria-label="Finger color legend">
+              <span class="finger-legend__item"><span class="finger-legend__swatch finger-legend__swatch--pinky"></span>Pinky</span>
+              <span class="finger-legend__item"><span class="finger-legend__swatch finger-legend__swatch--ring"></span>Ring</span>
+              <span class="finger-legend__item"><span class="finger-legend__swatch finger-legend__swatch--middle"></span>Middle</span>
+              <span class="finger-legend__item"><span class="finger-legend__swatch finger-legend__swatch--index-l"></span>Index (L / R)</span>
+              <span class="finger-legend__item"><span class="finger-legend__swatch finger-legend__swatch--thumb"></span>Thumb</span>
+            </div>
+
+            <p class="card__text text-sm">
+              Need help with finger placement or posture? <a href="../../typing-tips/index.html">View Typing Tips</a>.
+            </p>
+          </aside>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>DruthaType — practice locally, improve consistently.</span>
+      <span class="text-muted">No account required.</span>
+    </div>
+  </footer>
+</body>
+</html>
