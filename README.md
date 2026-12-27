@@ -76,5 +76,6 @@ Then open `http://localhost:8000/`.
 
 ## Deployment
 
-GitHub Pages — push to `main`, Pages auto-deploys from the repo root.
-See **Settings → Pages** for the live URL.
+Live at **https://abhijith-sastra.github.io/Druthatype/** — hosted free on
+GitHub Pages. Every push to `main` auto-deploys within ~1 minute; no build
+step or CI config needed.
